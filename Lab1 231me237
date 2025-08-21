@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+</head>
+<body>
+<h1>  Omkar Alwandi - Portfolio</h1>
+<img src="https://via.placeholder.com/800x200" alt="Banner Image">
+<section>
+    <h2>About Me</h2>
+    <p>I am a <b>student</b> in NITK.</p>
+    <p><i> "Laughter is the best medicine"</i></p>
+    </section>
+<section>
+<h2>My Projects</h2>
+<ul>
+<li><a href="#">Project 1</a></li>
+<li><a href="#">Project 2</a></li>
+<li><a href="#">Project 3</a></li>
+</ul>
+</section>
+<section>
+    <h2>Education</h2>
+    <p>National Institute of Technology Karnatka</p>
+</section>
+<section>
+    <h2>Hobbies</h2>
+    <p>Chess, swimming, volleyball</p>
+</section>
+    <h2>Contact Me</h2>
+    <form>
+    Name: <input type="text"><br><br>
+    Email: <input type="email"><br><br>
+    Message: <textarea></textarea><br><br>
+    <input type="submit" value="Submit">
+    </form>
+    </section>
